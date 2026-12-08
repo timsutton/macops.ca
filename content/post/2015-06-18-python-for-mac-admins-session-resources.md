@@ -18,3 +18,5 @@ Looking forward to seeing some of you there!
 **Update:** MacDevOps published the session recordings. [Watch this session on YouTube](https://www.youtube.com/watch?v=y8BtRlkYIwA) or use the player below.
 
 {{< youtube y8BtRlkYIwA >}}
+
+<hr>
