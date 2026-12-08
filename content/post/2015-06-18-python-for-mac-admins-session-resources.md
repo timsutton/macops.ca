@@ -15,4 +15,6 @@ If you'd like to follow along, I'm putting the [code resources up on GitHub](htt
 
 Looking forward to seeing some of you there!
 
-**Update:** MacDevOps published videos of the recorded sessions. You can find mine on the [talks]({{< relref "/page/talks.md" >}}) page.
+**Update:** MacDevOps published the session recordings. [Watch this session on YouTube](https://www.youtube.com/watch?v=y8BtRlkYIwA) or use the player below.
+
+{{< youtube y8BtRlkYIwA >}}
